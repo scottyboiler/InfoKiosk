@@ -1,0 +1,10 @@
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Local configuration and runtime data
+WidgetPoC/appsettings.json
+WidgetPoC/userprefs.json
+WidgetPoC/espn_response.json

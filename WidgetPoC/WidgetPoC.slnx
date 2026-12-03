@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WidgetPoC.csproj" />
+  <Project Path="WidgetPoC.Tests/WidgetPoC.Tests.csproj" />
+</Solution>

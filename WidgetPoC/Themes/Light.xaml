@@ -1,0 +1,27 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <LinearGradientBrush x:Key="WindowBackgroundBrush" MappingMode="Absolute" StartPoint="0,0" EndPoint="1350,1350">
+        <GradientStop Color="Linen" Offset="0.0"/> <!-- Warm ivory -->
+        <GradientStop Color="Gainsboro" Offset="0.25"/> <!-- Soft silver -->
+        <GradientStop Color="LightGray" Offset="0.5"/> <!-- Cool gray -->
+        <GradientStop Color="Gainsboro" Offset="0.75"/> <!-- Pale blue-gray -->
+        <GradientStop Color="Gainsboro" Offset="1.0"/> <!-- Misty gray -->
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="PrimaryTextBrush" Color="DarkSlateGray"/> <!-- Deep slate blue -->
+    <SolidColorBrush x:Key="ChromeTextBrush" Color="DarkSlateGray"/> <!-- Deep slate blue -->
+    <SolidColorBrush x:Key="ConditionsTextBrush" Color="DarkSlateGray"/> <!-- Muted steel blue -->
+    <SolidColorBrush x:Key="SportsHeadingBrush" Color="Teal"/> <!-- Ocean blue -->
+    <SolidColorBrush x:Key="BreakingNewsHeadingBrush" Color="MediumVioletRed"/> <!-- Raspberry -->
+    <SolidColorBrush x:Key="CalendarHeadingBrush" Color="Purple"/> <!-- Plum purple -->
+    <SolidColorBrush x:Key="CalendarHighlightBrush" Color="Sienna"/> <!-- Burnt orange -->
+    <SolidColorBrush x:Key="LinkBrush" Color="DarkCyan"/> <!-- Link blue -->
+    <SolidColorBrush x:Key="ScratchPadTextBrush" Color="DarkSlateGray"/> <!-- Deep slate blue -->
+    <SolidColorBrush x:Key="ScratchPadBorderBrush" Color="SlateGray"/> <!-- Slate gray -->
+    <SolidColorBrush x:Key="CommuteHeadingBrush" Color="SeaGreen"/> <!-- Forest teal -->
+    <SolidColorBrush x:Key="ScoreHeadingBrush" Color="DarkGoldenrod"/> <!-- Antique gold -->
+    <SolidColorBrush x:Key="FavoriteLinksHeadingBrush" Color="Brown"/> <!-- Terracotta -->
+    <SolidColorBrush x:Key="AlertWarningBrush" Color="Firebrick"/> <!-- Alert red-orange -->
+    <SolidColorBrush x:Key="AlertClearBrush" Color="Green"/> <!-- Green -->
+    <SolidColorBrush x:Key="ButtonHoverBrush" Color="Gainsboro"/> <!-- Light blue-gray -->
+    <SolidColorBrush x:Key="ButtonPressedBrush" Color="LightSteelBlue"/> <!-- Medium blue-gray -->
+</ResourceDictionary>
