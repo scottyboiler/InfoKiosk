@@ -100,9 +100,9 @@ namespace WidgetPoC
 
         public bool LightMode { get; set; } = false;
         public bool EnableWeatherBasedBackground { get; set; } = false;
-        public double WeatherLatitude { get; set; } = 39.7684;
-        public double WeatherLongitude { get; set; } = -86.1581;
-        public string CurrentConditionsXmlUrl { get; set; } = "https://forecast.weather.gov/xml/current_obs/KIND.xml";
+        public double WeatherLatitude { get; set; } = 39.9556;
+        public double WeatherLongitude { get; set; } = -86.0139;
+        public string CurrentConditionsXmlUrl { get; set; } = "https://forecast.weather.gov/xml/current_obs/KUMP.xml";
 
         /// <summary>
         /// Reopen the most recently saved Scratch Pad at startup unless explicitly disabled.
